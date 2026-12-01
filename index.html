@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calle Oslo | Satori Villa and Zen Villa, Nueva Andalucía</title>
+  <meta name="description" content="Two new villas side by side in Nueva Andalucía, Marbella. Choose one, walk its floor plan room by room and step inside.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1c1a17">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="intro" id="intro" aria-hidden="true"><p><span>Satori</span><i>&amp;</i><span>Zen</span></p><small id="introText"></small></div>
+
+  <header class="top" id="top">
+    <a class="mark" href="#hero"><b id="markTitle"></b><small id="markPlace"></small></a>
+    <nav class="nav" id="nav" aria-label="Parts of the page">
+      <a href="#pick">Choose</a><a href="#plans">Plans</a><a href="#gallery">Rooms</a><a href="#compare">Numbers</a><a href="#finishes">Finishes</a><a href="#location">Place</a>
+    </nav>
+    <div class="switch" id="switch" role="tablist" aria-label="Villa"></div>
+    <a class="top-cta" href="#enquire">Enquire</a>
+  </header>
+
+  <main>
+    <section class="hero" id="hero" data-tone="dark">
+      <div class="hero-pics" id="heroPics" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow" id="heroEyebrow"></p>
+        <h1 id="heroLine"></h1>
+        <p class="lede" id="heroText"></p>
+        <a class="btn light" href="#pick" id="heroCta"></a>
+      </div>
+      <div class="hero-names" id="heroNames"></div>
+      <dl class="hero-facts" id="heroFacts"></dl>
+    </section>
+
+    <section class="pick" id="pick" data-tone="light">
+      <header class="head">
+        <p class="eyebrow" id="pickEyebrow"></p>
+        <h2 id="pickTitle"></h2>
+        <p class="lede" id="pickText"></p>
+      </header>
+      <div class="pick-cards" id="pickCards"></div>
+    </section>
+
+    <section class="plans" id="plans" data-tone="light">
+      <header class="head">
+        <p class="eyebrow" id="plansEyebrow"></p>
+        <h2 id="plansTitle"></h2>
+        <p class="lede" id="plansText"></p>
+      </header>
+      <div class="plans-grid">
+        <aside class="plans-side">
+          <div class="levels" id="levels" role="tablist" aria-label="Level"></div>
+          <ol class="rooms" id="rooms"></ol>
+          <p class="level-total"><span id="totalLabel"></span><b id="totalNo"></b></p>
+        </aside>
+        <div class="plan-stage" id="planStage">
+          <div class="plan-move" id="planMove">
+            <img id="planImg" alt="">
+            <div class="dots" id="dots"></div>
+          </div>
+          <div class="room-card" id="roomCard" hidden>
+            <img id="roomPic" alt="" hidden>
+            <div><b id="roomName"></b><span id="roomSize"></span></div>
+          </div>
+          <button class="whole" id="whole" type="button" hidden></button>
+          <p class="plan-illus" id="planIllus" hidden></p>
+          <div class="plan-mode" id="planMode" hidden><button type="button" data-m="render">Render</button><button type="button" data-m="drawing">Drawing</button></div>
+          <p class="plan-name" id="planName"></p>
+        </div>
+      </div>
+      <p class="fine" id="plansNote"></p>
+    </section>
+
+    <section class="gallery" id="gallery" data-tone="dark">
+      <header class="head">
+        <p class="eyebrow" id="galEyebrow"></p>
+        <h2 id="galTitle"></h2>
+        <p class="lede" id="galText"></p>
+      </header>
+      <div class="gal-tabs" id="galTabs" role="tablist"></div>
+      <div class="gal-stage" id="galStage">
+        <img id="galA" alt="" class="on"><img id="galB" alt="">
+        <button class="arrow prev" id="galPrev" type="button" aria-label="Previous picture">←</button>
+        <button class="arrow next" id="galNext" type="button" aria-label="Next picture">→</button>
+        <p class="gal-count"><b id="galNo">01</b><span id="galOf">/ 01</span><i id="galCap"></i></p>
+      </div>
+      <div class="gal-thumbs" id="galThumbs"></div>
+    </section>
+
+    <section class="compare" id="compare" data-tone="light">
+      <header class="head">
+        <p class="eyebrow" id="cmpEyebrow"></p>
+        <h2 id="cmpTitle"></h2>
+      </header>
+      <div class="cmp-names" id="cmpNames"></div>
+      <div class="cmp-rows" id="cmpRows"></div>
+      <div class="cmp-facts" id="cmpFacts"></div>
+      <div class="story" id="story"></div>
+    </section>
+
+    <section class="finishes" id="finishes" data-tone="stone">
+      <div class="fin-grid">
+        <header class="head">
+          <p class="eyebrow" id="finEyebrow"></p>
+          <h2 id="finTitle"></h2>
+          <p class="lede" id="finText"></p>
+          <ul class="brands" id="brands"></ul>
+        </header>
+        <div class="fin-list" id="finList"></div>
+      </div>
+    </section>
+
+    <section class="location" id="location" data-tone="dark">
+      <div class="loc-grid">
+        <header class="head">
+          <p class="eyebrow" id="locEyebrow"></p>
+          <h2 id="locTitle"></h2>
+          <p class="lede" id="locText"></p>
+          <ul class="near" id="near"></ul>
+        </header>
+        <div class="loc-pics" id="locPics"></div>
+      </div>
+    </section>
+
+    <section class="enquire" id="enquire" data-tone="light">
+      <div class="enq-grid">
+        <header class="head">
+          <p class="eyebrow" id="enqEyebrow"></p>
+          <h2 id="enqTitle"></h2>
+          <p class="lede" id="enqText"></p>
+          <p class="contact"><a id="enqMail" href="#"></a><a id="enqPhone" href="#"></a></p>
+          <p class="files-label" id="filesLabel"></p>
+          <div class="files" id="files"></div>
+        </header>
+        <form class="form" id="form" novalidate>
+          <div class="two"><label><span id="fFirst"></span><input name="first" type="text" autocomplete="off"></label><label><span id="fLast"></span><input name="last" type="text" autocomplete="off"></label></div>
+          <div class="two"><label><span id="fEmail"></span><input name="email" type="email" autocomplete="off"></label><label><span id="fPhone"></span><input name="phone" type="tel" autocomplete="off"></label></div>
+          <div class="two"><label><span id="fVilla"></span><select name="villa" id="fVillaSel"></select></label><label><span id="fWho"></span><select name="who" id="fWhoSel"></select></label></div>
+          <button class="btn dark" type="submit" id="fButton"></button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" data-tone="dark">
+    <p class="foot-names"><span>Satori</span><i>&amp;</i><span>Zen</span></p>
+    <p class="foot-agent">Exclusively with <b id="footAgent"></b></p>
+    <p class="foot-note" id="footNote"></p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+  <script src="demo.js"></script>
+  <script src="demo-steps.js"></script>
+</body>
+</html>
